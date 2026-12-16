@@ -30,6 +30,12 @@
 
 ---
 
+# Mockups:
+<img src="Mockup1.jpeg" alt="Mockup1" />
+<img src="Mockup2.jpeg" alt="Mockup2" />
+
+---
+
 ## 🔗 Official Submission Links
 
 * **🎥 Demo Video (Google Drive):**  
