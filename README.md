@@ -31,8 +31,8 @@
 ---
 
 # Mockups:
-<img src="Mockup1.jpeg" alt="Mockup1" />
 <img src="Mockup2.jpeg" alt="Mockup2" />
+<img src="Mockup1.jpeg" alt="Mockup1" />
 
 ---
 
